@@ -33,6 +33,8 @@ Screen Shots of Wire Frames: <br><br>
 <img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment%202/Documentation/otraffic.JPG"><br><br>
 6. Traffic Information <br><br>
 <img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment%202/Documentation/oinfo.JPG"><br><br>
+Displayed in tabular format<br><br>
+<img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment%202/Documentation/traff1.JPG"><br><br>
 7. Main Page with HTML5 features<br><br>
 <img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment%202/Documentation/o_main.png"><br><br>
 8. JS Lint<BR><BR>
