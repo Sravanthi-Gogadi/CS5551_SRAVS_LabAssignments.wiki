@@ -35,5 +35,5 @@ Screen Shots of Wire Frames: <br><br>
 <img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment%202/Documentation/oinfo.JPG"><br><br>
 7. Main Page with HTML5 features<br><br>
 <img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment%202/Documentation/o_main.png"><br><br>
-8. JS Lint
+8. JS Lint<BR><BR>
 <img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment%202/Documentation/jslintimg.JPG"><br><br>
