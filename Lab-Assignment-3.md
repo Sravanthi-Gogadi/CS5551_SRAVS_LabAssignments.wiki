@@ -41,7 +41,7 @@ This page includes the text box to enter the keyword to be searched and translat
 <b>5. Drop Down For languages</b><br><br>
 In this page we can see a drop down that includes three languages German, French and Hindi<br><br>
 <img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment3/images/home%20drop.png"><br><br>
-<b>6. Videos loaded and translated text <b><br><br>
+<b>6. Videos loaded and translated text </b><br><br>
 In this page the translated text for the search keyword and the top videos regarding the text are displayed<br><br>
 <img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment3/images/homevideo.JPG"><br><br>
 
