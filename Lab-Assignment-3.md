@@ -22,6 +22,8 @@ Create mashup application using two web services <<br>
 <br>
 <b> 2. Home Page></b><br><br>
 <img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment3/images/hello.png"<br><br>
+<b> 3. Facebook Login></b><br><br>
+<img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment3/images/hello%20(2).png"><br><br>
 <H3> Screenshots of Website</H3>
 <br>
 <b>1. Social Sign in Page</b><br><br>
