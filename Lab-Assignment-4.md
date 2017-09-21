@@ -43,8 +43,8 @@
 <img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment4/Documentation/scanlinkres.jpeg"><br>
 <h3> Link opened with Youtube</h3>
 <p> Finally the link is opened with the youtube app</p><br>
-<img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment4/Documentation/scanopen.jpeg"><br>
-<a href="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/tree/master/Lab%20Assignment4/Source">Link to the Source code</a>
+<img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment4/Documentation/scanopen.jpeg"><br><br>
+<h2><a href="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/tree/master/Lab%20Assignment4/Source">Link to the Source code</a></h2>
 
 
 
