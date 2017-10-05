@@ -42,4 +42,4 @@
 <img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment%206/Documentation/uplog1.JPG"><br>
 <b>User Registration verification with null values</b><br><br>
 <img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment%206/Documentation/upreg.JPG"><br>
-<h3>Link to source code:https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/tree/master/Lab%20Assignment%206/Source</h3>
+<h5>Link to source code:https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/tree/master/Lab%20Assignment%206/Source</h5>
