@@ -12,7 +12,7 @@ Extend your application created in Lab tutorial 6 with the following:<br>
 <h2><u>Wireframes</u></h2>
 <p> I have intially designed the wireframes for my application to get the basic app format.<p/><br>
 <img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment%207/Documentation/lab76.JPG"><br><br><br>
-<img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment%207/Documentation/lab772.jpg"><br><br>
+<img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment%207/Documentation/lab772.JPG"><br><br>
 <h2>Application Screenshots</h2>
 <img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment%207/Documentation/lab71.JPG"><br><br>
 <p>This image shows the details of shopping malls near me along with the google maps that includes markers on them. These markers help the user to find the exact location on the map</p><br><br>
