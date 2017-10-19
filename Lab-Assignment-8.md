@@ -16,12 +16,12 @@ I have used the uclassify api from the list of Knowledge services to perform the
 <img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment8/Documentation/lab82.JPG">
 <h3> Mobile view </h3><br>
 <img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment8/Documentation/lab85.JPG">
-<h3>Get malls details and reviews</h3><br>
+<h3>Get malls details and reviews</h3>
 Here the malls information are displayed along with the reviews for which the gender analysis in done for the text included.
 <h3>Browser view</h3>
 <img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment8/Documentation/lab83.JPG"><br>
 <h3> Mobile view </h3>
 <img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment8/Documentation/lab84.JPG"><br>
-<h3>JSON file</h3><br>
+<h3>JSON file</h3>
  The json file through which I can access the required places nearby by using the google places api. I have deployed it in the node js framework.<br><br>
 <img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment8/Documentation/lab81.JPG">
