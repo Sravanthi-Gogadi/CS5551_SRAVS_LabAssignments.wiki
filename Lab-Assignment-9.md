@@ -9,12 +9,14 @@ ii) Use Four Square Api for getting the venues of particular location.<br>
  Page display the details according to selected use case<br>
  Provide options for update or delete data<br>
 <h2>Home Page</h2>
-<img src=""><br>
+<img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment%209/Documentation/t1.JPG"><br>
 <h2>Before Update<h2>
-<img src="">
+<img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment%209/Documentation/t2.JPG">
 <h2>After Update</h2>
-<img src=""><br>
+<img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment%209/Documentation/t3.JPG"><br>
 <h2>Before delete</h2>
-<img src=""><br>
+<img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment%209/Documentation/t4.JPG"><br>
 <h2>After Delete</h2>
-<img src="">
+<img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment%209/Documentation/t5.JPG">
+<h2>Mongo Database</h2>
+<img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment%209/Documentation/t7.JPG">
