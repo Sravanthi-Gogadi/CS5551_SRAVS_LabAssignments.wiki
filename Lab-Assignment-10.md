@@ -24,7 +24,7 @@ I have initally created the mashup of two api namely knowledge services api by g
 I have deployed the application in the heroku environment and the link is included below<br><br>
 <img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment%2010/Documentation/heroku.JPG">
 <br><br>
-<a href="https://young-hamlet-13489.herokuapp.com/">Link for the deployed heroku application</a>
-<br>
-<a href="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/tree/master/Lab%20Assignment%2010/Source">Source code link"</a>
+<b><a href="https://young-hamlet-13489.herokuapp.com/">Link for the deployed heroku application</a>
+<br><br></b>
+<a href="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/tree/master/Lab%20Assignment%2010/Source">Source code link</a>
 
