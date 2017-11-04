@@ -7,20 +7,19 @@
 <h2>Android Watch Application Screenshots</h2>
 <h3>Android Smart Watch</h3>
 I have used the google api to display the nearby shopping malls in android smart watch which is deployed in the emulator.<br>
-<h3>Android Smart Watch Result</h3>
-Here are the results which include the names of the shopping malls nearby<br><<br>
 <img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment%2010/Documentation/watch1.JPG">
 <h2>Enter city</h2>
 <img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment%2010/Documentation/watch2.JPG">
 <h2>Result of Smart Watch</h2>
-<img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment%2010/Documentation/pic11.jpg">
+Here are the results of Smart Watch
+<img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment%2010/Documentation/watch3.jpg">
 <h2>Heroku Deployment</h2>
 I have initally created the mashup of two api namely knowledge services api by google and the translation api to translate the text displayed in the previous api to selected language.
 <br>
 <h3>Home Page</h3>
-<img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment%2010/Documentation/pic2.JPG"><br>
+<img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment%2010/Documentation/pic11.jpg"><br>
 <h3>Results of the application</h3>
-<img src=""><br>
+<img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment%2010/Documentation/pic2.JPG"><br>
 <h3>Deployment in the heroku</h3>
 I have deployed the application in the heroku environment and the link is included below<br>
 <img src="https://github.com/Sravanthi-Gogadi/CS5551_SRAVS_LabAssignments/blob/master/Lab%20Assignment%2010/Documentation/heroku.JPG">
